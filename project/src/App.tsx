@@ -72,7 +72,7 @@ const products: Product[] = [
     name: 'Fahita Brisa',
     description: '• Carne moída;\n• Frango;\n• Batata;\n• Molho especial.',
     category: 'Fahitas',
-    image: '/f%C3%A1ita%20brisa.png',
+    image: "/faita%20brisa.png",
     price: 4400,
     featured: false,
     addons: [],
