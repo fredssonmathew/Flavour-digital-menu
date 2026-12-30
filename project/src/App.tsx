@@ -99,26 +99,7 @@ const products: Product[] = [
   },
 ];
 
-    id: 'smash-flavour',
-    name: 'Smash Flavour',
-    description: '• 100g de carne bovina;\n• Bacon;\n• Cebola caramelizada;\n• Batata palha;\n• Molho especial da casa.',
-    category: 'Hambúrgueres',
-    image: '/foto_hamburguer_smash_flavour.jpg',
-    price: null,
-    featured: true,
-    addons: [],
-  },
-  {
-    id: 'fahita-carne-moida',
-    name: 'Fahita de Carne Moída',
-    description: '• Carne moída;\n• Cebola picada;\n• Salsa;\n• Temperos especiais.',
-    category: 'Fahitas',
-    image: '/foto_fahita_de_carne_moida.jpg',
-    price: null,
-    featured: true,
-    addons: [],
-  },
-];
+    
 
 const categories: { label: Category; eyebrow: string }[] = [
   { label: 'Todos', eyebrow: 'A casa toda' },
