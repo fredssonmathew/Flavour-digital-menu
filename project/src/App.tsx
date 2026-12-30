@@ -35,6 +35,7 @@ type CartItem = {
   addons: string[];
 };
 
+
 const products: Product[] = [
   {
     id: 'big-flavour',
@@ -47,6 +48,57 @@ const products: Product[] = [
     addons: [],
   },
   {
+    id: 'smash-flavour',
+    name: 'Smash Flavour',
+    description: '• 100g de carne bovina;\n• Bacon;\n• Cebola caramelizada;\n• Batata palha;\n• Molho especial da casa.',
+    category: 'Hambúrgueres',
+    image: '/foto_hamburguer_smash_flavour.jpg',
+    price: 3000,
+    featured: true,
+    addons: [],
+  },
+  {
+    id: 'fahita-carne-moida',
+    name: 'Fahita de Carne Moída',
+    description: '• Carne moída;\n• Cebola picada;\n• Salsa;\n• Temperos especiais.',
+    category: 'Fahitas',
+    image: '/foto_fahita_de_carne_moida.jpg',
+    price: 4400,
+    featured: true,
+    addons: [],
+  },
+  {
+    id: 'fahita-brisa',
+    name: 'Fahita Brisa',
+    description: '• Carne moída;\n• Frango;\n• Batata;\n• Molho especial.',
+    category: 'Fahitas',
+    image: '/foto_fahita_brisa.jpg',
+    price: 4400,
+    featured: false,
+    addons: [],
+  },
+  {
+    id: 'fahita-vege',
+    name: 'Fahita Vege',
+    description: '• Pimenta;\n• Cebola;\n• Tomate;\n• Cogumelo;\n• Milho doce;\n• Salsinha.',
+    category: 'Fahitas',
+    image: '/foto_fahita_vege.jpg',
+    price: 3400,
+    featured: false,
+    addons: [],
+  },
+  {
+    id: 'batata-mexicana',
+    name: 'Batata Mexicana',
+    description: '• Chouriço caseiro;\n• Molhos especiais;\n• Batata.',
+    category: 'Fahitas',
+    image: '/foto_batata_mexicana.jpg',
+    price: 1700,
+    featured: false,
+    addons: [],
+  },
+];
+
     id: 'smash-flavour',
     name: 'Smash Flavour',
     description: '• 100g de carne bovina;\n• Bacon;\n• Cebola caramelizada;\n• Batata palha;\n• Molho especial da casa.',
